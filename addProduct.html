@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">ProductLog</div>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="add-product.html" class="active">Add Product</a></li>
+        </ul>
+    </nav>
+
+    <!-- Add Product Form -->
+    <section class="form-section">
+        <h2>Add New Product</h2>
+        <form class="product-form">
+            <p id="error-message"></p>
+            <input type="text" placeholder="Product Name" id="input-productName">
+            <input type="file" id="imageInput" accept="image/*">
+            <img id="preview" width="150">
+            <textarea placeholder="Product Description" id="description"></textarea>
+            <button id="addProducts">Add Product</button>
+            <!-- Loader -->
+            <div id="loader" class="loader-overlay">
+                <div class="loader">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+
+        </form>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">ProductLog</div>
+
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="addProduct.html">Add Product</a></li>
+  </ul>
+</nav>
+
+<!-- Product Details -->
+<div id="loader" class="loader-overlay">
+  <div class="loader">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</div>
+<section class="product-details" id="product-details" style="display:none;">
+
+  <!-- product details will be loaded here  -->
+
+</section>
+
+
+<script src="script.js"></script>
+<script src="productDetails.js"></script>
+</body>
+</html>
